@@ -390,12 +390,12 @@
   tags:
   - tag-production
 - identifiers:
-  - pkg:github/gitbutlerapp/gitbutler@release/0.14.1
-  - pkg:generic/gitbutlerapp/gitbutler?vcs_url=git%2Bhttps://github.com/gitbutlerapp/gitbutler.git%40release/0.14.1
+  - pkg:github/gitbutlerapp/gitbutler@release/0.14.2
+  - pkg:generic/gitbutlerapp/gitbutler?vcs_url=git%2Bhttps://github.com/gitbutlerapp/gitbutler.git%40release/0.14.2
   original_license: FSL-1.1-MIT
   license: MIT
   delay_yrs: 2
-  release_date: '2026-11-30'
+  release_date: '2026-12-05'
   description: The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte
   website: https://gitbutler.com
   tags:
@@ -483,12 +483,12 @@
   - extension
   - oss
 - identifiers:
-  - pkg:github/mariadb-corporation/maxscale@maxscale-23.08.3
-  - pkg:generic/mariadb-corporation/maxscale?vcs_url=git%2Bhttps://github.com/mariadb-corporation/MaxScale.git%40maxscale-23.08.3
+  - pkg:github/mariadb-corporation/maxscale@maxscale-23.08.4
+  - pkg:generic/mariadb-corporation/maxscale?vcs_url=git%2Bhttps://github.com/mariadb-corporation/MaxScale.git%40maxscale-23.08.4
   original_license: BUSL-1.1
   license: GPL-2.0-or-later
   delay_yrs: 3
-  release_date: '2026-11-05'
+  release_date: '2026-12-05'
   description: An intelligent database proxy.
   website: https://github.com/mariadb-corporation/MaxScale/wiki
   notes: 3-year delay. Versions through 21.06 are now GPL. v25.01+ switched to proprietary.
