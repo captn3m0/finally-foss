@@ -52,12 +52,12 @@
   - subscription
   - subscription-management
 - identifiers:
-  - pkg:github/burla-cloud/burla@0.8.10
-  - pkg:generic/burla-cloud/burla?vcs_url=git%2Bhttps://github.com/Burla-Cloud/burla.git%400.8.10
+  - pkg:github/burla-cloud/burla@0.8.11
+  - pkg:generic/burla-cloud/burla?vcs_url=git%2Bhttps://github.com/Burla-Cloud/burla.git%400.8.11
   original_license: FSL-1.1-ALv2
   license: Apache-2.0
   delay_yrs: 2
-  release_date: '2026-11-22'
+  release_date: '2026-12-27'
   description: The simplest way to scale Python.
   website: https://burla.dev
   tags:
